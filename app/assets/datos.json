@@ -1,0 +1,48 @@
+[
+
+  {
+    "id": "1",
+    "titulo": "Posavasos Boho Naturales",
+    "descripcion": "Conjunto de posavasos hechos a mano con diseño inspirado en elementos botánicos y paleta de colores terracota, verde, mostaza y beige. Están tejidos en fibras naturales con un estilo bohemio y otoñal, ideales para dar un toque artesanal y cálido a tus espacios.",
+    "urlImagen": "https://i.pinimg.com/1200x/47/4d/48/474d48518ccadaeb70a2ca54a6b4030d.jpg",
+    "mostrarTodo": false
+  },
+
+
+  {
+    "id": "2",
+    "titulo": "Brazaletes Artesanales Tierra",
+    "descripcion": "Juego de brazaletes hechos a mano con materiales naturales en tonos tierra. Cada pieza combina texturas orgánicas y diseño bohemio, evocando calidez y autenticidad.",
+    "urlImagen": "https://i.pinimg.com/736x/c6/72/51/c67251f6af7aa7fdeb55d9dafef5f8ae.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "3",
+    "titulo": "Collar rústico de madera",
+    "descripcion": "Collar artesanal elaborado con madera natural y cordón, realzado con detalles circulares y un diseño bohemio rústico. Perfecto para realzar looks casuales con un toque orgánico y artesanal.",
+    "urlImagen": "https://i.pinimg.com/1200x/34/f5/96/34f5968b79c0deab4eaa1b54b1f7e79e.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "4",
+    "titulo": "Pulseras Doradas Marinas",
+    "descripcion": "Set de pulseras doradas con colgantes marinos como conchas, caracoles, perlas y estrellas de mar. Perfectas para complementar outfits veraniegos con un estilo boho playero y elegante.",
+    "urlImagen": "https://i.pinimg.com/736x/ef/7f/e6/ef7fe65b3b4b5d2c931c046b14fa530c.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "5",
+    "titulo": "Botella  Floral Iluminada",
+    "descripcion": "Botella de cristal  pintada a mano con delicados motivos florales, equipada con sistema de iluminación interior. Perfecta como pieza decorativa y luminosa que aporta un ambiente cálido y artístico a cualquier espacio.",
+    "urlImagen": "https://i.pinimg.com/1200x/3b/f0/8e/3bf08e9166a48aa5401310905c881271.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "6",
+    "titulo": "Aretes Boho con Caracoles",
+    "descripcion": "Aretes artesanales con diseño circular tejido en fibras naturales, decorados con caracoles y toques dorados. Ideales para complementar atuendos bohemios, veraniegos o de inspiración tropical.",
+    "urlImagen": "https://i.pinimg.com/736x/ce/61/a0/ce61a0f036c9b1d1749f4df528af5c4a.jpg",
+    "mostrarTodo": false
+  }
+
+]
