@@ -128,7 +128,7 @@ export default function PerfilUsuario() {
               "¿Estás seguro de que deseas cerrar sesión?",
               [
                 { text: "Cancelar", style: "cancel" },
-                { text: "Cerrar sesión", onPress: () => console.log("Sesión cerrada") }
+                { text: "Cerrar sesión", onPress: () => router.push("/app") }
               ]
             )
           }

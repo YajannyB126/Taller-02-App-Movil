@@ -19,7 +19,7 @@ export default function Lista() {
 
   return (
     <ScrollView>
-      <View style={{ flex: 1, padding: 20 }}>
+      <View style={{ flex: 1, padding: 20, backgroundColor: "#ffffffff" }}>
         <Text
           style={{
             fontSize: 24,
@@ -37,7 +37,7 @@ export default function Lista() {
           value={textoBuscar}
           onChangeText={setTextoBuscar}
           style={{
-            backgroundColor: "#F3F4F6",
+            backgroundColor: "#f4f7ffff",
             marginBottom: 20,
             height: 45,
             justifyContent: "center",

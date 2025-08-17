@@ -9,7 +9,6 @@ export default function App() {
     { titulo: 'Inicio de sesión', icon: 'lock', color: '#2c3e50', router: 'inicio-sesion' },
     { titulo: 'Pantalla principal', icon: 'home', color: '#f174bdff', router: 'pantalla-principal' },
     { titulo: 'Lista de elementos', icon: 'format-list-bulleted', color: '#e67e22', router: 'lista-elementos' },
-    { titulo: 'Detalle de elemento', icon: 'information-outline', color: '#3498db', router: 'detalle-elemento' },
     { titulo: 'Formulario de registro', icon: 'form-select', color: '#9b59b6', router: 'formulario-registro' },
     { titulo: 'Configuración', icon: 'cog-outline', color: '#7f8c8d', router: 'configuracion' },
     { titulo: 'Perfil de usuario', icon: 'account-outline', color: '#8e44ad', router: 'lista-usuarios' },

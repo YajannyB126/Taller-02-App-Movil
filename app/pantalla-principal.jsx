@@ -8,7 +8,7 @@ import { router } from 'expo-router';
 export default function PantallaPrincipal() {
   return (
       <ScrollView>
-        <View style={{ flex: 1, justifyContent: "center", padding: 20 }}>
+        <View style={{ flex: 1, justifyContent: "center", padding: 20, backgroundColor: "#ffffff" }}>
           <Text
             style={{
               fontSize: 36,

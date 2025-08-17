@@ -57,7 +57,7 @@ export default function ListaServicios() {
   };
 
   return (
-    <ScrollView style={{ flex: 1, padding: 6 }}>
+    <ScrollView style={{ flex: 1, padding: 6, backgroundColor: "#ffffffff" }}>
       <View
         style={{
           display: "flex",

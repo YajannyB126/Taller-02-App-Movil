@@ -39,7 +39,7 @@ export default function ListaUsuarios() {
                   })
                 }
             style={{ 
-              backgroundColor: '#f5f5f5',
+              backgroundColor: '#f6f7fcff',
               padding: 16,
               borderRadius: 12,
               marginBottom: 20,

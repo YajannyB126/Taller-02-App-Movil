@@ -8,7 +8,7 @@ export default function HomeScreen() {
   const [datosLista, setDatosLista] = useState(datos);
 
   return (
-    <View style={{ flex: 1, backgroundColor: "#fff" }}>
+    <View style={{ flex: 1, backgroundColor: "#ffffff" }}>
       <ScrollView style={{ flex: 1, paddingHorizontal: 15 }}>
         
         {/* Título */}
@@ -57,12 +57,13 @@ export default function HomeScreen() {
           </TouchableOpacity>
         </View>
 
-        {/* Imagen principal */}
-        <Image
-          source={require('./assets/img/home.jpg')}
-          style={{ width: '100%', height: 210, borderRadius: 10, marginBottom: 20 }}
-          resizeMode="contain"
-        />
+        <View style={{ alignItems: "center" }}>
+          <Image
+            source={require('./assets/img/home.jpg')}
+            style={{ width: '70%', height: 240, borderRadius: 80, marginBottom: 20,  }}
+          
+          />
+        </View>
 
         {/* Lista de elementos */}
         {datosLista.map((item, index) => (

@@ -1,3 +1,4 @@
+import { router } from "expo-router";
 import React, { useState } from "react";
 import {
   View,
@@ -21,7 +22,7 @@ export default function Configuracion() {
     setNotificacionesActivas(valor);
     Alert.alert(
       "Notificaciones",
-      valor ? "Notificaciones activadas ✓" : "Notificaciones desactivadas"
+      valor ? "Notificaciones activadas" : "Notificaciones desactivadas"
     );
   };
 
@@ -32,8 +33,7 @@ export default function Configuracion() {
       {
         text: "Cerrar sesión",
         style: "destructive",
-        onPress: () =>
-          Alert.alert("Sesión cerrada", "Has cerrado sesión exitosamente"),
+        onPress: () => router.push("/app"),
       },
     ]);
   };
@@ -68,7 +68,9 @@ export default function Configuracion() {
             <IconButton icon="account" size={24} />
             <Text style={{ fontSize: 16 }}>Cuenta</Text>
           </View>
-          <IconButton icon="chevron-right" size={24} />
+          <IconButton icon="chevron-right" size={24} 
+          onPress={() => router.push("/perfil-usuario")}
+          />
         </TouchableOpacity>
 
         {/* Notificaciones */}
