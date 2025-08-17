@@ -11,12 +11,12 @@ export default function HomeScreen() {
     <View style={{ flex: 1, backgroundColor: "#ffffff" }}>
       <ScrollView style={{ flex: 1, paddingHorizontal: 15 }}>
         
-        {/* Título */}
+
         <Text style={{ fontSize: 20, fontWeight: "bold", marginTop: 40, marginBottom: 15 }}>
           Home
         </Text>
 
-        {/* Botones de navegación */}
+
         <View style={{ flexDirection: "row", marginBottom: 20 }}>
           <TouchableOpacity
             style={{
@@ -65,7 +65,7 @@ export default function HomeScreen() {
           />
         </View>
 
-        {/* Lista de elementos */}
+ 
         {datosLista.map((item, index) => (
           <View key={item.id} style={{ flexDirection: "row", paddingVertical: 15, borderBottomWidth: 1, borderBottomColor: "#e0e0e0" }}>
             
@@ -76,7 +76,7 @@ export default function HomeScreen() {
                 height: 70, 
                 marginRight: 15, 
                 borderRadius: 6,
-                backgroundColor: "#f0f0f0" // Color de fondo mientras carga
+                backgroundColor: "#f0f0f0" 
               }}
               onError={(error) => {
                 console.log(`Error cargando imagen para ${item.titulo}:`, error);
@@ -114,12 +114,12 @@ export default function HomeScreen() {
           </View>
         ))}
 
-        {/* Espacio para que el contenido no quede detrás de la navegación */}
+
         <View style={{ height: 80 }} />
 
       </ScrollView>
 
-      {/* Navegación inferior */}
+
       <View style={{
         flexDirection: "row",
         justifyContent: "space-around",

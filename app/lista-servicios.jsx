@@ -53,7 +53,7 @@ export default function ListaServicios() {
 
   const handleServicePress = (servicio) => {
     console.log(`Servicio seleccionado: ${servicio.title}`);
-    // Aquí puedes agregar la lógica de navegación o cualquier otra acción
+
   };
 
   return (

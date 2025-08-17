@@ -4,18 +4,17 @@ import { useLocalSearchParams } from "expo-router";
 import datos from "./assets/datos.json";
 
 export default function DetalleElemento() {
-  // ✅ RECIBIMOS LA INFO QUE ENVIAMOS DESDE LA LISTA
+
   const parametros = useLocalSearchParams();
   
-  // ✅ EXTRAEMOS LA INFO DE FORMA SIMPLE
+
   const titulo = parametros.titulo;
   const descripcion = parametros.descripcion;
   const imagen = parametros.imagen;
 
-  // ✅ VERIFICAMOS SI VIENE INFO ESPECÍFICA
+
   const tieneElementoEspecifico = titulo && descripcion && imagen;
 
-  // ✅ SI NO VIENE INFO ESPECÍFICA, USAMOS EL PRIMER ELEMENTO DEL JSON
   const elementoAMostrar = tieneElementoEspecifico 
     ? { titulo, descripcion, imagen: imagen }
     : { 
@@ -28,7 +27,7 @@ export default function DetalleElemento() {
     <ScrollView>
       <View style={{ flex: 1, padding: 20 }}>
         
-        {/* ✅ SIEMPRE MOSTRAMOS UN ELEMENTO ESPECÍFICO */}
+
         <Image
           source={{ uri: elementoAMostrar.imagen }}
           style={{

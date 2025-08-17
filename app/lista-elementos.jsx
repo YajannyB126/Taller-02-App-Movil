@@ -2,19 +2,19 @@ import React, { useState, useEffect } from "react";
 import { View, ScrollView, Image } from "react-native";
 import { Text, TextInput, Button } from "react-native-paper";
 import { useRouter } from "expo-router";
-import datos from "./assets/datos.json"; // tu archivo JSON
+import datos from "./assets/datos.json"; 
 
 export default function Lista() {
   const router = useRouter();
   const [textoBuscar, setTextoBuscar] = useState("");
-  const [mostrarElemento, setMostrarElemento] = useState(datos); // <- cambio aquí
+  const [mostrarElemento, setMostrarElemento] = useState(datos); 
 
-  // Filtrar elementos cada vez que cambie textoBuscar
+
   useEffect(() => {
     const filtrados = datos.filter((item) =>
       item.titulo.toLowerCase().includes(textoBuscar.toLowerCase())
     );
-    setMostrarElemento(filtrados); // <- cambio aquí
+    setMostrarElemento(filtrados); 
   }, [textoBuscar]);
 
   return (
@@ -45,7 +45,7 @@ export default function Lista() {
           left={<TextInput.Icon icon="magnify" />}
         />
 
-        {mostrarElemento.map((item) => ( // <- cambio aquí
+        {mostrarElemento.map((item) => (
           <View
             key={item.id}
             style={{

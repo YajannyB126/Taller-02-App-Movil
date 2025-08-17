@@ -12,12 +12,12 @@ import { Text, IconButton } from "react-native-paper";
 export default function Configuracion() {
   const [notificacionesActivas, setNotificacionesActivas] = useState(true);
 
-  // Función para mostrar alerta simple al tocar cada item
+  // Esta función permite mostrar alerta simple al tocar cada item
   const mostrarAlerta = (titulo, mensaje) => {
     Alert.alert(titulo, mensaje);
   };
 
-  // Maneja el cambio en switch y muestra alerta
+  // Hace el cambio en switch para el botón configuración y muestra alerta
   const manejarNotificaciones = (valor) => {
     setNotificacionesActivas(valor);
     Alert.alert(
@@ -26,7 +26,7 @@ export default function Configuracion() {
     );
   };
 
-  // Maneja botón cerrar sesión con alerta confirmación
+
   const manejarCerrarSesion = () => {
     Alert.alert("Cerrar Sesión", "¿Estás seguro de que deseas cerrar sesión?", [
       { text: "Cancelar", style: "cancel" },
@@ -47,7 +47,7 @@ export default function Configuracion() {
           </Text>
         </View>
 
-        {/* Cuenta */}
+
         <TouchableOpacity
           onPress={() =>
             mostrarAlerta("Cuenta", "Accediste a configuración de cuenta")
@@ -73,7 +73,7 @@ export default function Configuracion() {
           />
         </TouchableOpacity>
 
-        {/* Notificaciones */}
+
         <View
           style={{
             flexDirection: "row",
@@ -97,7 +97,7 @@ export default function Configuracion() {
           />
         </View>
 
-        {/* Privacidad */}
+
         <TouchableOpacity
           onPress={() =>
             mostrarAlerta(
@@ -124,7 +124,7 @@ export default function Configuracion() {
           <IconButton icon="chevron-right" size={24} />
         </TouchableOpacity>
 
-        {/* Seguridad */}
+ 
         <TouchableOpacity
           onPress={() =>
             mostrarAlerta("Seguridad", "Accediste a configuración de seguridad")
@@ -148,7 +148,7 @@ export default function Configuracion() {
           <IconButton icon="chevron-right" size={24} />
         </TouchableOpacity>
 
-        {/* Ayuda */}
+
         <TouchableOpacity
           onPress={() => mostrarAlerta("Ayuda", "Accediste al centro de ayuda")}
           style={{
@@ -170,7 +170,7 @@ export default function Configuracion() {
           <IconButton icon="chevron-right" size={24} />
         </TouchableOpacity>
 
-        {/* Botón Cerrar sesión */}
+
         <TouchableOpacity
           onPress={manejarCerrarSesion}
           style={{
